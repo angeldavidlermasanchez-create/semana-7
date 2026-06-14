@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Seguridad",
+  "descripcion": "Falla en las luminarias del parque principal, la zona queda completamente a oscuras."
+}
+
+Ejemplo 2:
+{
+  "tipo": "Aseo Urbano",
+  "descripcion": "Acumulación de basura no recolectada en la esquina de la avenida central."
+}

@@ -1,0 +1,3 @@
+Al enviar una petición POST a http://localhost:3000/reportes con un objeto JSON, el servidor recibe los datos a través de 'req.body' gracias al middleware express.json(). El sistema genera un ID único sumando 1 al tamaño actual del arreglo y guarda el nuevo reporte usando el método .push() dentro del array 'reportes'.
+
+Cuando consultamos la ruta GET en http://localhost:3000/reportes, el servidor responde devolviendo ese mismo arreglo con todos los objetos acumulados. Como los datos se guardan en un array en la memoria RAM, la lista se mantiene llena mientras el proceso de Node.js siga activo, pero si el servidor se apaga o se reinicia, el array vuelve a quedar vacío ([ ]).
